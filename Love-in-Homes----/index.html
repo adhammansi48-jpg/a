@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love in Homes - فندق كلاب فاخر في هونغ كونغ</title>
+    
+    <!-- تحسين محركات البحث SEO -->
+    <meta name="description" content="فندق فاخر للكلاب في هونغ كونغ. رعاية 24/7، غرف VIP، كاميرات مراقبة، تدريب وعناية صحية.">
+    <meta name="keywords" content="فندق كلاب, هونغ كونغ, رعاية كلاب, تربية كلاب, فندق حيوانات أليفة">
+    
+    <!-- ربط ملفات CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- خطوط جوجل -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="شعار Love in Homes">
+                <span>Love in Homes</span>
+            </div>
+            
+            <!-- قائمة التنقل الرئيسية -->
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#services">الخدمات</a></li>
+                <li><a href="#rooms">الغرف</a></li>
+                <li><a href="#gallery">معرض الصور</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+            
+            <!-- زر الحجز -->
+            <div class="nav-buttons">
+                <a href="#booking" class="btn btn-primary">احجز الآن</a>
+                
+                <!-- أزرار إمكانية الوصول -->
+                <div class="accessibility">
+                    <button id="increase-font" class="access-btn"><i class="fas fa-plus"></i></button>
+                    <button id="decrease-font" class="access-btn"><i class="fas fa-minus"></i></button>
+                    <button id="dark-mode" class="access-btn"><i class="fas fa-moon"></i></button>
+                    <button id="language-en" class="access-btn">EN</button>
+                </div>
+            </div>
+            
+            <!-- زر القائمة للجوال -->
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي (Hero Section) مع فيديو -->
+    <section class="hero" id="home">
+        <video autoplay muted loop playsinline class="hero-video" poster="images/hero-poster.jpg">
+            <source src="videos/hotel-tour.mp4" type="video/mp4">
+            متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>فندق فاخر لأصدقائك الأوفياء <br> في قلب هونغ كونغ</h1>
+            <p>رعاية 24/7، غرف VIP، كاميرات مراقبة مباشرة، وأفضل طاقم تدريب</p>
+            <a href="#booking" class="btn btn-large">احجز موعداً الآن</a>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">خدماتنا الفاخرة</h2>
+            <p class="section-subtitle">نقدم أفضل رعاية لكلبك في هونغ كونغ</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-bed"></i>
+                    <h3>غرف VIP</h3>
+                    <p>غرف فاخرة مكيفة مع أسرة مريحة وتلفزيون بقنوات خاصة للكلاب</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-video"></i>
+                    <h3>كاميرات 24/7</h3>
+                    <p>شاهد كلبك في أي وقت عبر تطبيق الجوال</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-dog"></i>
+                    <h3>تدريب متخصص</h3>
+                    <p>مدربون محترفون لتعليم كلبك الأوامر الأساسية</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-cut"></i>
+                    <h3>عناية وتجميل</h3>
+                    <p>حمام، قص شعر، قص أظافر، وتنظيف أسنان</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-car"></i>
+                    <h3>خدمة نقل</h3>
+                    <p>نحن نستلم ونوصل كلبك من وإلى المنزل</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-bone"></i>
+                    <h3>طعام صحي</h3>
+                    <p>وجبات محضرة من أفضل المكونات الطازجة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الغرف والأجنحة -->
+    <section class="rooms" id="rooms">
+        <div class="container">
+            <h2 class="section-title">غرف وأجنحة فاخرة</h2>
+            <p class="section-subtitle">اختر الغرفة المناسبة لكلبك</p>
+            
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <img src="images/room1.jpg" alt="غرفة كلاسيك">
+                    <div class="room-info">
+                        <h3>غرفة كلاسيك</h3>
+                        <p>للإقامات القصيرة، مساحة مريحة مع سرير ناعم</p>
+                        <p class="price"><span>$50</span> / الليلة</p>
+                        <a href="#booking" class="btn btn-secondary">احجز</a>
+                    </div>
+                </div>
+                
+                <div class="room-card featured">
+                    <div class="badge">الأكثر طلباً</div>
+                    <img src="images/room2.jpg" alt="جناح ديلوكس">
+                    <div class="room-info">
+                        <h3>جناح ديلوكس</h3>
+                        <p>غرفة كبيرة مع منطقة لعب خاصة وكاميرا 24/7</p>
+                        <p class="price"><span>$90</span> / الليلة</p>
+                        <a href="#booking" class="btn btn-primary">احجز</a>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <img src="images/room3.jpg" alt="جناح VIP">
+                    <div class="room-info">
+                        <h3>جناح VIP</h3>
+                        <p>غرفة فاخرة جداً مع خدمة خاصة وجلسات تدريب يومية</p>
+                        <p class="price"><span>$150</span> / الليلة</p>
+                        <a href="#booking" class="btn btn-secondary">احجز</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- معرض الصور -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">شاهد كلبك وهو يستمتع</h2>
+            <p class="section-subtitle">صور حقيقية من فندقنا</p>
+            
+            <div class="gallery-grid">
+                <img src="images/dog-playing1.jpg" alt="كلب يلعب">
+                <img src="images/dog-playing2.jpg" alt="كلب يستلم تدريب">
+                <img src="images/dog-sleeping.jpg" alt="كلب نائم في غرفة">
+                <img src="images/dog-eating.jpg" alt="كلب يأكل">
+                <img src="images/dog-group.jpg" alt="كلاب تلعب معاً">
+                <img src="images/dog-care.jpg" alt="عناية بكلب">
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم من نحن -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>من نحن</h2>
+                    <p>Love in Homes هو أول فندق فاخر للكلاب في هونغ كونغ. تأسس عام 2020 على يد دكتورة بيطرية ومتخصصين في سلوك الكلاب.</p>
+                    <p>هدفنا هو توفير بيئة آمنة وممتعة لكلبك عندما تكون مشغولاً أو مسافراً. نضمن لراحتك البال ورفاهية كلبك.</p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">كلب استضفناهم</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">عملاء راضون</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">رعاية</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/about-us.jpg" alt="فريق العمل مع كلب">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- نموذج الحجز (الجزء الأهم) -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <h2 class="section-title">احجز الآن</h2>
+            <p class="section-subtitle">املأ النموذج وسنقوم بالتواصل معك قريباً</p>
+            
+            <form id="booking-form" class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="owner-name">اسمك الكامل</label>
+                        <input type="text" id="owner-name" name="owner-name" placeholder="أدخل اسمك" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">رقم الجوال</label>
+                        <input type="tel" id="phone" name="phone" placeholder="05X XXX XXXX" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="dog-name">اسم كلبك</label>
+                        <input type="text" id="dog-name" name="dog-name" placeholder="أدخل اسم الكلب" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="dog-breed">سلالة الكلب</label>
+                        <select id="dog-breed" name="dog-breed" required>
+                            <option value="">اختر السلالة</option>
+                            <option value="labrador">لابرادور</option>
+                            <option value="german">راعي ألماني</option>
+                            <option value="bulldog">بلدغ</option>
+                            <option value="poodle">بودل</option>
+                            <option value="husky">هاسكي</option>
+                            <option value="other">أخرى</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="dog-age">عمر الكلب</label>
+                        <input type="number" id="dog-age" name="dog-age" min="0" max="20" placeholder="بالسنوات">
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="room-type">نوع الغرفة</label>
+                        <select id="room-type" name="room-type" required>
+                            <option value="">اختر نوع الغرفة</option>
+                            <option value="classic">كلاسيك - $50/ليلة</option>
+                            <option value="deluxe">ديلوكس - $90/ليلة</option>
+                            <option value="vip">VIP - $150/ليلة</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="check-in">تاريخ الدخول</label>
+                        <input type="date" id="check-in" name="check-in" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="check-out">تاريخ المغادرة</label>
+                        <input type="date" id="check-out" name="check-out" required>
+                    </div>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="special-needs">احتياجات خاصة (اختياري)</label>
+                    <textarea id="special-needs" name="special-needs" rows="3" placeholder="مثلاً: دواء معين، طعام خاص، خوف من الكلاب الأخرى..."></textarea>
+                </div>
+                
+                <!-- خدمات إضافية -->
+                <div class="form-group full-width">
+                    <label>خدمات إضافية:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="extra-training"> تدريب يومي (+$20)</label>
+                        <label><input type="checkbox" name="extra-grooming"> عناية وتجميل (+$30)</label>
+                        <label><input type="checkbox" name="extra-photos"> تصوير احترافي (+$15)</label>
+                        <label><input type="checkbox" name="extra-transport"> خدمة نقل (+$25)</label>
+                    </div>
+                </div>
+                
+                <!-- طريقة الدفع -->
+                <div class="form-group full-width">
+                    <label>طريقة الدفع:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="payment" value="cash" checked> نقداً عند الوصول</label>
+                        <label><input type="radio" name="payment" value="card"> بطاقة ائتمان</label>
+                        <label><input type="radio" name="payment" value="bank"> تحويل بنكي</label>
+                    </div>
+                </div>
+                
+                <!-- السعر الإجمالي (سيتم حسابه بالجافاسكربت) -->
+                <div class="total-price" id="total-price">
+                    السعر الإجمالي: $<span id="price-amount">0</span>
+                </div>
+                
+                <button type="submit" class="btn btn-large btn-block">إرسال الحجز</button>
+                <div id="form-message" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+<!-- قسم اتصل بنا -->
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>معلومات الاتصال</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 طريق فيكتوريا، هونغ كونغ</p>
+                <p><i class="fas fa-phone"></i> +852 1234 678</p>
+                <p><i class="fas fa-envelope"></i> info@loveinhomes.hk</p>
+                <p><i class="fas fa-clock"></i> مفتوح 24 ساعة، 7 أيام</p>
+                
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1FXrRpAQB9/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/man_lets_gosh?igsh=MXg4MGdwamxtd251bQ%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com/@temxpv?si=WceDiv_9NOjGrYre" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://wa.me/962799872445" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="contact-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.908735327754!2d114.1694!3d22.2799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDE2JzQ3LjYiTiAxMTTCsDEwJzA5LjgiRQ!5e0!3m2!1sen!2s!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+    </section>
+
+    <!-- فوتر الموقع -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="Love in Homes">
+                    <p>فندق فاخر للكلاب في هونغ كونغ</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#services">الخدمات</a></li>
+                        <li><a href="#rooms">الغرف</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li><a href="#services">غرف VIP</a></li>
+                        <li><a href="#services">كاميرات 24/7</a></li>
+                        <li><a href="#services">تدريب</a></li>
+                        <li><a href="#services">عناية</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتحصل على عروضنا</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Love in Homes. جميع الحقوق محفوظة. تصميم ادهم منسي
+        </div>
+    </footer>
+
+    <!-- ربط ملف الجافاسكربت -->
+    <script src="script.js"></script>
+</body>
+</html>
